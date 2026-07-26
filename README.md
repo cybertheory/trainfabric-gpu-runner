@@ -118,8 +118,8 @@ Your research repo owns the train/eval code. Keep the eval contract in `protocol
 
 ## Docs
 
-- Trainfabric agents: https://trainfabric.ai/docs/agents (or your deployed `/docs/agents`)
-- Monorepo control plane: https://github.com/cybertheory/trainfabric
+- Trainfabric agents guide: `/docs/agents` on the Trainfabric dashboard
+- Control plane monorepo: https://github.com/cybertheory/trainfabric
 
 ## License
 
